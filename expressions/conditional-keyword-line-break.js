@@ -6,19 +6,19 @@ function capitalizeWords(str) {
   }).join(" ");
 }
 
-var compName = thisComp.name;
+compName = thisComp.name;
 
 if (compName.indexOf("City") !== -1) {
-  var parts = compName.split("City");
+  parts = compName.split("City");
   parts[0] = parts[0].trim();
   parts[1] = "City" + parts[1].trim();
-  var newText = parts.join("\r");
+  newText = parts.join("\r");
   capitalizeWords(newText);
 } else if (compName.indexOf("County") !== -1) {
-  var parts = compName.split("County");
+  parts = compName.split("County");
   parts[0] = parts[0].trim();
   parts[1] = "County" + parts[1].trim();
-  var newText = parts.join("\r");
+  newText = parts.join("\r");
   capitalizeWords(newText);
 } else {
   capitalizeWords(compName);
